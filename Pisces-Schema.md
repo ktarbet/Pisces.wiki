@@ -8,21 +8,21 @@ Each Series data is stored in a separate table.  A table named â€˜SeriesCatalogâ
 |column name | description|
 |-----------|------------|
 |id	|Primary key (integer)|
-|ParentID *|	SiteDataTypeID of containing folder|
-|IsFolder *|	When true this row represents a folder not a series|
-|SortOrder *|	Sort order within a folder for user interface|
+|parentid *|	SiteDataTypeID of containing folder|
+|isfolder *|	When true this row represents a folder not a series|
+|sortorder *|	Sort order within a folder for user interface|
 |iconname *|	Use to render an icon based on the source of data|
-|Name	|Display Name and name for equations referencing this Series/row|
-|SiteID|	Reference to site/location information|
-|Units|	Units of measurement such as: feet,cfs, or acre-feet|
-|TimeInterval|	One of : (Instant, Daily, Monthly)|
-|Parameter|	Description for data such as: daily average flow|
-|TableName|	Unique database table name for this Series/row|
-|Provider|	Name of a class derived from Reclamation.TimeSeries.Series (or Series)|
-|ConnectionString|	Provider specific connection information such as a path to an excel file, sheet name, or specific parameter code |
-Expression|	Equation expression for computed series|
-Notes|	User notes|
-Enabled|	Used to active or deactive calculations and presentation of data|
+|name	|Display Name and name for equations referencing this Series/row|
+|siteid|	Reference to site/location information|
+|units|	Units of measurement such as: feet,cfs, or acre-feet|
+|timeinterval|	One of : (Instant, Daily, Monthly)|
+|parameter|	Description for data such as: daily average flow|
+|tablename|	Unique database table name for this Series/row|
+|provider|	Name of a class derived from Reclamation.TimeSeries.Series (or Series)|
+|connectionstring|	Provider specific connection information such as a path to an excel file, sheet name, or specific parameter code |
+expression|	Equation expression for computed series|
+notes|	User notes|
+enabled|	Used to active or deactive calculations and presentation of data|
 
 
 ![schema for pisces database](https://raw.githubusercontent.com/usbr/Pisces/master/Pisces_open/images/schema.png)
