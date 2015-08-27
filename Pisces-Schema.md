@@ -1,3 +1,16 @@
+## SiteCatalog table
+
+horizontal datum - datum description for lat/long
+elevation,  elevation of the site (in units of vertical datum description)
+vertical datum description of vertical datum for the site.
+elevation method - method used to determine elevation
+vertical accuracy, accuracy of elevation
+timezone, full name example: US/Pacific
+timezone_offset, optional hours -08:00 
+install -- date site was installed
+active flag  -- site is currently being used T/F  default T if blank
+responsibility -- maintenance responsibility
+
 
 ## SeriesCatalog Table
 
