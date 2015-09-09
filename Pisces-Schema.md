@@ -50,6 +50,15 @@ enabled|	Used to active or deactive calculations and presentation of data|
 ![schema for pisces database](https://raw.githubusercontent.com/usbr/Pisces/master/Pisces_open/images/schema.png)
 
 
+## SeriesProperties Table
+|column name | description|
+|-----------|------------|
+|id	|Primary key (integer)|
+|seriesid| link to seriescatalog id|
+|name| property name|
+|value|property value|
+
+
 Here is the SQLite command to create seriescatalog. 
 
 ```sql
