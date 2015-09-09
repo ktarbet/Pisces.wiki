@@ -2,6 +2,9 @@ Pisces meta data is contained in the following database tables.
 
 
 ## SiteCatalog table
+
+The sitecatalog table is used to describe a point where timeseries data is collected.
+
 |column name | description|
 |-----------|------------|
 |siteid | identifier for the site example: LakeMead|
@@ -51,6 +54,9 @@ enabled|	Used to active or deactive calculations and presentation of data|
 
 
 ## SeriesProperties Table
+
+The seriesproperties table is used to store series specific information.  This is supplemental or additional data to the seriescatalog.  For example the period of record information is stored as properties t1,t2,count.  Where t1 is the date of the first record, t2 is the data of the last record, and count is the total number of records in a series.
+
 |column name | description|
 |-----------|------------|
 |id	|Primary key (integer)|
