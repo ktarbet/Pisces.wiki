@@ -1,15 +1,24 @@
-## SiteCatalog table
+Pisces meta data is contained in the following database tables.  
 
-horizontal datum - datum description for lat/long
-elevation,  elevation of the site (in units of vertical datum description)
-vertical datum description of vertical datum for the site.
-elevation method - method used to determine elevation
-vertical accuracy, accuracy of elevation
-timezone, full name example: US/Pacific
-timezone_offset, optional hours -08:00 
-install -- date site was installed
-active flag  -- site is currently being used T/F  default T if blank
-responsibility -- maintenance responsibility
+
+## SiteCatalog table
+|column name | description|
+|-----------|------------|
+|siteid | identifier for the site example: LakeMead|
+|description | description for this site location|
+|latitude| latitude of site|
+|longitude| longitude of site|
+|elevation|  elevation of the site (in units of vertical datum description) |
+|timezone| full name example: US/Pacific|
+|install | date site was installed|
+|horizontal_datum | datum description for lat/long. Example: (WGS84)|
+|vertical_datum| description of vertical datum for the site. example(NGVD29)|
+|vertical accuracy| accuracy of elevation|
+|elevation_method | method used to determine elevation|
+|tz_offset| optional hours -08:00 |
+|active_flag  | site is currently being used T/F  default T if blank|
+|responsibility | maintenance responsibility|
+|agency_region | grouping by organization regions|
 
 
 ## SeriesCatalog Table
