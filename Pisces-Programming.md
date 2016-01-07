@@ -1,6 +1,13 @@
 # Writing code to manage a Pisces Database
 
-All the operations that you perform using the Pisces user interface can be done with .net code.  For managing a large number of series -- writing code is the way to go. 
+All the operations that you perform using the Pisces user interface can be done with .net code.  For managing a large number of series -- writing code is the way to go.   The examples here will be in C#.
+
+
+## Programming Setup
+
+Pisces programming will reference two assemblies:  Reclamation.Core.dll and Reclamation.TimeSeries.dll
+
+
 
 ## Connect to a Database
 
