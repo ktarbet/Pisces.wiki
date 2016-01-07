@@ -6,17 +6,32 @@ All the operations that you perform using the Pisces user interface can be done 
 
 The database connection is specific to your favorite database. But don't worry  -- the rest of your code is the same regardless of what database you use.  Pisces is setup to work with mysql, postgresql, sqlite, or sqlserver.  Below are examples for each database.
 
-Sqlite  http://www.sqlite.org  (Pisces default for working on a local file based database)
+_Sqlite_  http://www.sqlite.org  (Pisces default for working on a local file based database)
 
-var filename = @"c:\data\mydb.pdf";
-var server = SQLiteServer(filename);
+```
 
-Postgresql
+    var filename = @"c:\data\mydb.pdf";
+    var server = SQLiteServer(filename);
 
-var connectionString = "Server=127.0.0.1;Database=bigdata;User id=npgsql_tests;password=1234;";
-var server = PostgreSQL.GetPostgresServer(connectionString );
+```
+
+_Postgresql_  http://postgresql.org
+
+    var server = PostgreSQL.GetPostgresServer("mydatabase","myserver" ); 
+
+_mysql_  https://mariadb.org/
+
+    var dbname = ConfigurationManager.AppSettings["MySqlDatabase"];
+    var server = ConfigurationManager.AppSettings["MySqlServer"];
+    var user = ConfigurationManager.AppSettings["MySqlUser"];
+    var server = MySqlServer.GetMySqlServer(server, dbname, user);
 
 
+## manage your TimeSeriesDatabase
+
+Once you have the server variable you can work with the timeseries database.
+
+     var db = new TimeSeriesDatabase(server, LookupOption.SeriesName);
 
 
 
