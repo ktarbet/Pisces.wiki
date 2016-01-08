@@ -8,7 +8,6 @@ All the operations that you perform using the Pisces user interface can be done 
 Pisces programming will reference two assemblies:  Reclamation.Core.dll and Reclamation.TimeSeries.dll
 
 
-
 ## Connect to a Database
 
 The database connection is specific to your favorite database. But don't worry  -- the rest of your code is the same regardless of what database you use.  Pisces is setup to work with mysql, postgresql, sqlite, or sqlserver.  Below are examples for each database.
@@ -36,7 +35,22 @@ _mysql_  https://mariadb.org/
 
 ## manage your TimeSeriesDatabase
 
-Once you have the server variable you begin working with the timeseries database by creating a database object like this.
+Once you have the server variable you begin working with the timeseries database by creating an object like this.
 
      var db = new TimeSeriesDatabase(server);
 
+This object called 'db' can be used for many tasks:
+
+      // Get a list of series and sites in the database
+         var seriesCatalog = db.GetSeriesCatalog();
+         var siteCatalog = db.GetSiteCatalog();     
+  
+          Console.WriteLine("Series in Catalog: "+GetSeriesCatalog().Count());
+          Console.WriteLine("Sites in SiteCatalog: " + GetSiteCatalog().Count());
+
+     // get a reference to a series and compute the daily minimum and maximum (one value per day)
+         s = db.GetSeriesFromName("AmazonRiverFlow");
+         Series max = Math.DailyMax(s);
+         Series min = Math.DailyMin(s);
+
+         
