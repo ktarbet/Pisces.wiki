@@ -16,7 +16,7 @@ _Sqlite_  http://www.sqlite.org  (Pisces default for working on a local file bas
 
 ```
 
-    var filename = @"c:\data\mydb.pdf";
+    var filename = @"c:\data\mydb.pdb";
     var server = SQLiteServer(filename);
 
 ```
