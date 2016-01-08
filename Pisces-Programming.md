@@ -54,3 +54,4 @@ This object called 'db' can be used for many tasks:
          Series min = Math.DailyMin(s);
 
          
+See the [TestPiscesProgramming](https://github.com/usbr/Pisces/blob/master/HydrometServer/Tests/TestPiscesProgramming.cs) unit test an example that works with series, sites, and folders.
