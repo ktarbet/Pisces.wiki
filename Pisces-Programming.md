@@ -36,9 +36,7 @@ _mysql_  https://mariadb.org/
 
 ## manage your TimeSeriesDatabase
 
-Once you have the server variable you can work with the timeseries database.
+Once you have the server variable you begin working with the timeseries database by creating a database object like this.
 
-     var db = new TimeSeriesDatabase(server, LookupOption.SeriesName);
-
-
+     var db = new TimeSeriesDatabase(server);
 
