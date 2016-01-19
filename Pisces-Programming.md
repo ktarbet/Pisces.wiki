@@ -54,7 +54,7 @@ This object called 'db' can be used for many tasks:
          Series min = Math.DailyMin(s);
 
          
-Here are some complete examples that create Pisces databases on the hard drive.  
+Here are some complete examples that create Pisces databases on the hard drive.  This [csv](./test_river.csv.txt) file is used in one example.
 
 
 Example  | Description
