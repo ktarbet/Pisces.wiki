@@ -65,4 +65,4 @@ Example  | Description
 
 These examples create the following database.
 
-![pisces tree of programming example.  One folder for each month](/images/simple_pisces_ui)
+![pisces tree of programming example.  One folder for each month](images/programming_example_tree.jpg)
