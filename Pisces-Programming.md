@@ -32,7 +32,7 @@ _mysql_  https://mariadb.org/
     var user = ConfigurationManager.AppSettings["MySqlUser"];
     var server = MySqlServer.GetMySqlServer(server, dbname, user);
 
-## Create and populate your TimeSeriesDatabase
+## Create and populate your TimeSeriesDatabase with Reclamation and USGS data
 
     // Create an SqlLite Pisces Database
     var filename = @"c:\Temp\mySqlLiteDb.pdb";
