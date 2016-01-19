@@ -41,7 +41,7 @@ _mysql_  https://mariadb.org/
 
     // Query and add Grand Coulee (GCL) dam water level (FB) elevations from 7 days ago to today
     // Available Site and Parameter codes are available at this link: http://www.usbr.gov/pn/hydromet/arcread.html
-    var sHydromet = new HydrometDailySeries("GCL", "FB"); // Define query parameters
+    var sHydromet = new Reclamation.TimeSeries.Hydromet.HydrometDailySeries("GCL", "FB"); // Define query parameters
     sHydromet.Read(DateTime.Now.AddDays(-7), DateTime.Now); // Query data for the specified period
     pDB.AddSeries(sHydromet); // Add data to the Pisces database
 
