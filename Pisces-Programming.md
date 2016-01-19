@@ -56,7 +56,7 @@ This object called 'db' can be used for many tasks:
          
 For complete examples see
 
-First Header  | Second Header
+Example  | Description
 ------------- | -------------
- [TestPiscesProgrammingEasy](https://github.com/usbr/Pisces/blob/master/HydrometServer/Tests/TestPiscesProgrammingEasy.cs) | most simple example that works with a database, series, sites, and folders.
- [TestPiscesProgrammingFast](https://github.com/usbr/Pisces/blob/master/HydrometServer/Tests/TestPiscesProgrammingFast.cs)| High performance database management. However, the programming is not as simple.
+ [TestPiscesProgrammingEasy](https://github.com/usbr/Pisces/blob/master/HydrometServer/Tests/TestPiscesProgrammingEasy.cs) | simple example that minimize coding effort -- not super fast.
+ [TestPiscesProgrammingFast](https://github.com/usbr/Pisces/blob/master/HydrometServer/Tests/TestPiscesProgrammingFast.cs)| High performance database management. However, this takes a little more programming 
