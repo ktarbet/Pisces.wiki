@@ -54,9 +54,15 @@ This object called 'db' can be used for many tasks:
          Series min = Math.DailyMin(s);
 
          
-For complete examples see
+Here are some complete examples that create Pisces databases on the hard drive.  
+
 
 Example  | Description
 ------------- | -------------
  [TestPiscesProgrammingEasy](https://github.com/usbr/Pisces/blob/master/HydrometServer/Tests/TestPiscesProgrammingEasy.cs) | simple example that minimize coding effort -- not super fast.
  [TestPiscesProgrammingFast](https://github.com/usbr/Pisces/blob/master/HydrometServer/Tests/TestPiscesProgrammingFast.cs)| High performance database management. However, this takes a little more programming 
+
+
+These examples create the following database.
+
+![pisces tree of programming example.  One folder for each month](images/programming_example_tree.jpg)
