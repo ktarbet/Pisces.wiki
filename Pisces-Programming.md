@@ -34,11 +34,11 @@ _mysql_  https://mariadb.org/
 
 ## Create and populate your TimeSeriesDatabase with Reclamation and USGS data
 
-Create an SqlLite Pisces Database  
+Create an SqlLite Pisces Database
 
-    var filename = @"c:\Temp\mySqlLiteDb.pdb";
-    var server= new SQLiteServer(filename);
-    var db = new TimeSeriesDatabase(server);
+    var filename = @"c:\Temp\mySqlLiteDb.pdb"; // Define a Pisces database filename using a valid directory location
+    var server= new SQLiteServer(filename); // Create the Pisces database
+    var db = new TimeSeriesDatabase(server); // Set a variable to invoke for working with the database
 
 Query and add Grand Coulee (GCL) dam water level (FB) elevations from 7 days ago to today. Available Site and Parameter codes are available at this link: http://www.usbr.gov/pn/hydromet/arcread.html
    
