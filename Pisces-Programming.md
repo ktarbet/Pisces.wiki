@@ -35,22 +35,25 @@ _mysql_  https://mariadb.org/
 ## Create and populate your TimeSeriesDatabase with Reclamation and USGS data
 
 _Create an SqlLite Pisces Database_
+'''
     var filename = @"c:\Temp\mySqlLiteDb.pdb";
     var DB = new SQLiteServer(filename);
     var pDB = new TimeSeriesDatabase(DB);
-
+'''
 _Query and add Grand Coulee (GCL) dam water level (FB) elevations from 7 days ago to today_
 _Available Site and Parameter codes are available at this link: http://www.usbr.gov/pn/hydromet/arcread.html_
+'''   
     var sHydromet = new Reclamation.TimeSeries.Hydromet.HydrometDailySeries("GCL", "FB"); // Define query parameters
     sHydromet.Read(DateTime.Now.AddDays(-7), DateTime.Now); // Query data for the specified period
     pDB.AddSeries(sHydromet); // Add data to the Pisces database
-
+'''
 _Query and add Colorado River flows at the Lees Ferry gage from 7 days ago to today_
 _Available Site codes are available via USGS NWIS at this link: http://waterdata.usgs.gov/nwis/rt_
+'''    
     var sUSGS = new Reclamation.TimeSeries.Usgs.UsgsDailyValueSeries("09380000", Reclamation.TimeSeries.Usgs.UsgsDailyParameter.DailyMeanDischarge); // Define query parameters
     sUSGS.Read(DateTime.Now.AddDays(-7), DateTime.Now); // Query data for the specified period
     pDB.AddSeries(sUSGS); // Add data to the Pisces database
-
+'''
 ## Manage your TimeSeriesDatabase
 
 Once you have the server variable you begin working with the timeseries database by creating an object like this.
