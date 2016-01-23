@@ -39,6 +39,7 @@ The sitecatalog table is used to describe a point where timeseries data is colle
 |-----------|------------|
 |siteid | identifier for the site example: LakeMead|
 |description | description for this site location|
+|state| state code i.e. ID = Idaho|
 |latitude| latitude of site|
 |longitude| longitude of site|
 |elevation|  elevation of the site (in units of vertical datum description) |
