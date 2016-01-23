@@ -9,7 +9,6 @@ AS select `a`.`id` AS `id`,`a`.`parentid` AS `parentid`,`a`.`isfolder` AS `isfol
 
 |column name |description |
 |-----------|------------|
-|-----------|------------|
 |id	|Primary key (integer)|
 |parentid |	SiteDataTypeID of containing folder|
 |isfolder |	When true this row represents a folder not a series|
