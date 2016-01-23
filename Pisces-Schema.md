@@ -2,10 +2,35 @@ Pisces meta data is contained in the following database tables and views.
 
 
 ## view of SeriesCatalog and SiteCatalog combined (view_seriescatalog)
+
+AS select `a`.`id` AS `id`,`a`.`parentid` AS `parentid`,`a`.`isfolder` AS `isfolder`,`a`.`sortorder` AS `sortorder`,`a`.`iconname` AS `iconname`,`a`.`name` AS `name`,`a`.`siteid` AS `siteid`,`a`.`units` AS `units`,`a`.`timeinterval` AS `timeinterval`,`a`.`parameter` AS `parameter`,`a`.`tablename` AS `tablename`,`a`.`provider` AS `provider`,`a`.`connectionstring` AS `connectionstring`,`a`.`expression` AS `expression`,`a`.`notes` AS `notes`,`a`.`enabled` AS `enabled`,(case when ((`a`.`provider` = 'HydrometDailySeries') and (`a`.`connectionstring` like 'server=GreatPlains%')) then 'GreatPlains' when ((`a`.`provider` = 'HDBSeries') and (`a`.`connectionstring` like 'server=LCHDB2%')) then 'LCHDB2' when ((`a`.`provider` = 'HDBSeries') and (`a`.`connectionstring` like 'server=UCHDB2%')) then 'UCHDB2' when ((`a`.`provider` = 'HydrometDailySeries') and (`a`.`connectionstring` like 'server=PN;%')) then 'PN' else '' end) AS `server`,`b`.`value` AS `t1`,`c`.`value` AS `t2`,`d`.`value` AS `count` from (((`timeseries`.`seriescatalog` `a` left join `timeseries`.`seriesproperties` `b` on(((`b`.`seriesid` = `a`.`id`) and (`b`.`name` = 't1')))) left join `timeseries`.`seriesproperties` `c` on(((`c`.`seriesid` = `a`.`id`) and (`c`.`name` = 't2')))) left join `timeseries`.`seriesproperties` `d` on(((`d`.`seriesid` = `a`.`id`) and (`d`.`name` = 'count'))));
+
+
+
 |column name |description |
 |-----------|------------|
+|-----------|------------|
+|id	|Primary key (integer)|
+|parentid |	SiteDataTypeID of containing folder|
+|isfolder |	When true this row represents a folder not a series|
+|sortorder |	Sort order within a folder for user interface|
+|iconname |	Use to render an icon based on the source of data|
+|name	|Display Name and name for equations referencing this Series/row|
+|siteid|	Reference to site/location information|
+|units|	Units of measurement such as: feet,cfs, or acre-feet|
+|timeinterval|	One of : (Instant, Daily, Monthly)|
+|parameter|	Description for data such as: daily average flow|
+|tablename|	Unique database table name for this Series/row|
+|provider|	Name of a class derived from Reclamation.TimeSeries.Series (or Series)|
+|connectionstring|	Provider specific connection information such as a path to an excel file, sheet name, or specific parameter code |
+expression|	Equation expression for computed series|
+notes|	User notes|
+|enabled|	Used to active or deactive calculations and presentation of data|
+|server| source database server|
+|t1| beginning date/time of series|
+|t2| endinning date/time of series|
+|count| number of data points in this series|
 
-To DO -- add columns
 
 ## SiteCatalog table
 
@@ -53,7 +78,7 @@ Each Series data is stored in a separate table.  A table named â€˜SeriesCatalogâ
 |connectionstring|	Provider specific connection information such as a path to an excel file, sheet name, or specific parameter code |
 expression|	Equation expression for computed series|
 notes|	User notes|
-enabled|	Used to active or deactive calculations and presentation of data|
+|enabled|	Used to active or deactive calculations and presentation of data|
 
 
 ![schema for pisces database](https://raw.githubusercontent.com/usbr/Pisces/master/Pisces_open/images/schema.png)
