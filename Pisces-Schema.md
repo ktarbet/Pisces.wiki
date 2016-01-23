@@ -1,5 +1,11 @@
-Pisces meta data is contained in the following database tables.  
+Pisces meta data is contained in the following database tables and views.
 
+
+## view of SeriesCatalog and SiteCatalog combined (view_seriescatalog)
+|column name |description |
+|-----------|------------|
+
+To DO -- add columns
 
 ## SiteCatalog table
 
