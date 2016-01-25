@@ -6,3 +6,5 @@
 [Pisces Database Schema](Pisces-Schema)
 
 [Pisces core library](Pisces-Core)
+
+[Reading CSV data from the River Forecast Center](https://github.com/usbr/Pisces/wiki/Read-CSV-6-hour-%28River-Forecast-Center%29-time-series-data-and-convert-to-daily-with-c%23-code)
