@@ -17,6 +17,7 @@ The following code reads the csv file into a DataTable, computes the daily serie
                
                 var daily = Reclamation.TimeSeries.Math.DailyAverage(s);
                 daily.Table.TableName = csv.Columns[i].ColumnName;
+                 daily.Name = daily.Table.TableName;
                 db.AddSeries(daily);
             }
 
