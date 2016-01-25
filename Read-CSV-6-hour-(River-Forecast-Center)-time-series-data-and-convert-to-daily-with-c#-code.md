@@ -1,5 +1,5 @@
 
-This example takes a CSV file with multiple columns representing different time series. The first column is the Date/Time.  The data is in 6 hour intervals and we wish to convert to daily data.  The column names represent different water years superimposed on the the year 2016.
+This example takes a [CSV file](HEII1_QINE.ESPF10.csv) with multiple columns representing different time series. The first column is the Date/Time.  The data is in 6 hour intervals and we wish to convert to daily data.  The column names represent different water years superimposed on the the year 2016.
 
 
 The following code reads the csv file into a DataTable, computes the daily series for each column and finally saves the daily computed series in a Pisces database.
