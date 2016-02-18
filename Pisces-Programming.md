@@ -82,6 +82,27 @@ This object called 'db' can be used for many tasks:
          Series max = Math.DailyMax(s);
          Series min = Math.DailyMin(s);
 ```
+## Example of setting Series Properties on specific series
+
+The example below creates or updates a property called 'WholeWaterYear' on any series that has a name
+with the pattern (underscore PU)  "_pu".  In this database pu is cumulative precipitation. By setting this property calculations will always go back to October 1 -- the beginning of the water year.
+
+```c#
+// set WholeWaterYear on all PU series
+            var svr = PostgreSQL.GetPostgresServer("timeseries", "server1");
+            var db = new TimeSeriesDatabase(svr, Reclamation.TimeSeries.Parser.LookupOption.TableName);
+            var prop = db.GetSeriesProperties();
+
+            var sc = db.GetSeriesCatalog("name like '%\\_pu'");
+
+            foreach (var item in sc)
+            {
+                System.Console.WriteLine(item.Name);
+                SeriesProperties p = new SeriesProperties(item.id, db);
+                p.Set("WholeWaterYear", "True");
+                p.Save();
+            }
+```
          
 Here are some complete examples that create Pisces databases on the hard drive.  This [csv](./test_river.csv.txt) file is used in one example.
 
