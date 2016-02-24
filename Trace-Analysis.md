@@ -9,3 +9,7 @@ As an example, simulating x-number (traces) of different head-water and/or hydro
 3. Perform comparative analysis between each of the traces within a data-set
 
 ![Trace Analysis ](https://github.com/usbr/pisces/wiki/images/traceanalysis.png)
+
+In Development:
+1. Addition of an embedded window that would allow users to dynamically filter traces based on defined thresholds, and to sort traces based on some surrogate (flow volume, value at a specific time-step, etc).
+2. Canned reports to support Colorado River operations for the USBR LC and UC regions.
