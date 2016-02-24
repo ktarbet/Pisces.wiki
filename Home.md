@@ -1,7 +1,7 @@
 ## Analysis Types
 
 
-https://github.com/usbr/Pisces/wiki/Trace-Analsis
+https://github.com/usbr/Pisces/wiki/Trace-Analysis
 
 
 ## Programming related documents
