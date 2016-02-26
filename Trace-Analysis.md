@@ -14,6 +14,11 @@ Users may now also filter and sort their desired traces/scenarios via the scenar
 
 ![Trace Analysis ](https://github.com/usbr/pisces/wiki/images/traceInterface.png)
 
+The 2 images below show this in action. The first image is the 10-50-90 exceedance percentiles for Lake Mead elevations resulting in 107 traces of varying hydrologic assumptions. The second image shows the same exceedance percentiles after filtering the traces and only using the 20% lowest outflows from Lake Powell.
+
+![Trace Analysis ](https://github.com/usbr/pisces/wiki/images/allTraces.png)
+![Trace Analysis ](https://github.com/usbr/pisces/wiki/images/dryTraces.png)
+
 ## In Development:
 1. Addition of an embedded window that would allow users to dynamically filter traces based on defined thresholds, and to sort traces based on some surrogate (flow volume, value at a specific time-step, etc) - DONE!
 2. Canned reports to support Colorado River operations for the USBR LC and UC regions
