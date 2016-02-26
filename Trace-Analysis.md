@@ -4,12 +4,14 @@ The Trace Analysis feature can summarize data-sets with numerous time series tra
 
 As an example, simulating x-number (traces) of different head-water and/or hydrologic flow conditions through a water resources model would result in x-number (traces) of corresponding outputs. This analysis allows the user to:
 
-1. Isolate certain traces by input hydrologic condition (wet, dry, or average) and analyze their outputs
+1. Isolate certain traces by input hydrologic condition (wet, dry, or average) or some other threshold and analyze their outputs
 2. Determine the per-time-step exceedance probabilities of the entire data-set based on the traces 
 3. Perform comparative analysis between each of the traces within a data-set
+
+Users may now also filter and sort their desired traces/scenarios via the scenario selection interface. Using the menu on the lower left corner of the screen below, traces may be sorted by the desired metric. The example below shows traces sorted by the Lake Powell Outflow CY sum for the first year. Run14 on the table shows that it has the largest value for this metric. This is useful in sorting/filtering analysis to just those traces that meet a desired condition.
 
 ![Trace Analysis ](https://github.com/usbr/pisces/wiki/images/traceanalysis.png)
 
 ## In Development:
-1. Addition of an embedded window that would allow users to dynamically filter traces based on defined thresholds, and to sort traces based on some surrogate (flow volume, value at a specific time-step, etc)
+1. Addition of an embedded window that would allow users to dynamically filter traces based on defined thresholds, and to sort traces based on some surrogate (flow volume, value at a specific time-step, etc) - DONE!
 2. Canned reports to support Colorado River operations for the USBR LC and UC regions
