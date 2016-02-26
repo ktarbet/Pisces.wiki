@@ -8,9 +8,11 @@ As an example, simulating x-number (traces) of different head-water and/or hydro
 2. Determine the per-time-step exceedance probabilities of the entire data-set based on the traces 
 3. Perform comparative analysis between each of the traces within a data-set
 
-Users may now also filter and sort their desired traces/scenarios via the scenario selection interface. Using the menu on the lower left corner of the screen below, traces may be sorted by the desired metric. The example below shows traces sorted by the Lake Powell Outflow CY sum for the first year. Run14 on the table shows that it has the largest value for this metric. This is useful in sorting/filtering analysis to just those traces that meet a desired condition.
-
 ![Trace Analysis ](https://github.com/usbr/pisces/wiki/images/traceanalysis.png)
+
+Users may now also filter and sort their desired traces/scenarios via the scenario selection interface. Using the menu on the lower left corner of the screen below, traces may be sorted by the desired metric. The example below shows traces sorted by the Lake Powell Outflow CY sum for the first year. Run14 on the table shows that it has the largest value for this metric. Selecting only the traces that have high values for this metric allows the user to analyze the impacts to other model outputs that result from high Lake Powell outflows. In short, this is useful in sorting/filtering analysis to just traces that meet a desired condition.
+
+![Trace Analysis ](https://github.com/usbr/pisces/wiki/images/traceInterface.png)
 
 ## In Development:
 1. Addition of an embedded window that would allow users to dynamically filter traces based on defined thresholds, and to sort traces based on some surrogate (flow volume, value at a specific time-step, etc) - DONE!
