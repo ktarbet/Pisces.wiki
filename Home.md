@@ -2,6 +2,9 @@
 
 [MySQL database setup](https://github.com/usbr/Pisces/wiki/mysql-setup)
 
+## Web Services
+
+[Self hosting webservice setup](https://github.com/usbr/Pisces/wiki/webservice-setup)
 
 ## User Interface
 
