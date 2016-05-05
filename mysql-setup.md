@@ -29,10 +29,35 @@ Start Database (safe mode no password checking)
 
 `c:\utils\mysql\bin\mysqld --console --skip-grant-tables`
 
+set the root password to mysql
+`C:\utils\mysql>.\bin\mysql -u root  `
+
+`mysql> use mysql`
+
+`mysql> select user,host from user`
+    
+```+-----------+-----------+
+| user      | host      |
++-----------+-----------+
+| ktarbet   | %         |
+| web_user  | %         |
+| mysql.sys | localhost |
+| root      | localhost 
++-----------+-----------+
+```
+
+`mysql>UPDATE  USER SET authentication_string=PASSWORD('nice password') WHERE USER='root'  `
+
+Note: in some versions of mysql use password instead of authentication_string
+
 Start Database (normal way)
 
 `c:\utils\mysql\bin\mysqld --console `
 
-Download Database backup
+Download Database backup (timeseries.zip) on the following page
 
+https://github.com/usbr/Pisces/releases
 
+Unzip timeseries.zip and restore database
+
+`c:\utils\mysql\bin\mysql -u root  < timeseries.sql `
