@@ -2,4 +2,4 @@ Tools Menu -- Hydrologic model import
 
 This feature is used to import many scenarios (with multiple series each) using an excel spreadsheet (as meta-data input) to define the details of multiple scenario data on disk. The spreadsheet includes naming conventions/mapping between the hydrologic model and Pisces database. The names used in Pisces are used to directly map to river and reservoir simulation models.  
 
-[Example Spreadsheet](https://github.com/usbr/Pisces/tree/master/PiscesTestData/data/Scenarios/inputscenarioconfig.xlsx)
+[Example Spreadsheet](https://github.com/usbr/Pisces/tree/master/PiscesTestData/data/Scenarios/ 	InputScenarioConfig.xlsx)
