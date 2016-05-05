@@ -39,7 +39,7 @@ set the root password to mysql
 ```+-----------+-----------+
 | user      | host      |
 +-----------+-----------+
-| ktarbet   | %         |
+| ktarbet   | %         |    
 | web_user  | %         |
 | mysql.sys | localhost |
 | root      | localhost 
@@ -61,3 +61,9 @@ https://github.com/usbr/Pisces/releases
 Unzip timeseries.zip and restore database
 
 `c:\utils\mysql\bin\mysql -u root  < timeseries.sql `
+
+Notes on Security
+
+use an account like app_user for apps that only need read only access.  And of course set the appropriate permissions for the app_user (or other accounts)
+
+
