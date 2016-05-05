@@ -33,3 +33,6 @@ Start Database (normal way)
 
 `c:\utils\mysql\bin\mysqld --console `
 
+Download Database backup
+
+
