@@ -1,4 +1,9 @@
-## Analysis Types
+## Server Setup
+
+[MySQL database setup](https://github.com/usbr/Pisces/wiki/mysql-setup)
+
+
+## User Interface
 
 
 [Scenario \ Trace Analysis](https://github.com/usbr/Pisces/wiki/Trace-Analysis)
