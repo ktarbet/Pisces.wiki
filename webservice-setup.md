@@ -1,5 +1,13 @@
-
 For self hosting using [Nancy](http://nancyfx.org/)
+
+Windows permission setting is required to allow requests on a port.  I'm using 8080 for my testing.
+
+```
+C:\WINDOWS\system32>netsh http add urlacl url="http://+:8080/" user="Everyone"
+
+URL reservation successfully added
+C:\WINDOWS\system32>
+```
 
 `PiscesWebServices.exe --server`
 
