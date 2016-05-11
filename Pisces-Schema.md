@@ -64,7 +64,7 @@ Each Series data is stored in a separate table.  A table named â€˜SeriesCatalogâ
 |column name | description|
 |-----------|------------|
 |id	|Primary key (integer)|
-|parentid *|	SiteDataTypeID of containing folder|
+|parentid *|	id of containing folder|
 |isfolder *|	When true this row represents a folder not a series|
 |sortorder *|	Sort order within a folder for user interface|
 |iconname *|	Use to render an icon based on the source of data|
@@ -78,7 +78,7 @@ Each Series data is stored in a separate table.  A table named â€˜SeriesCatalogâ
 |connectionstring|	Provider specific connection information such as a path to an excel file, sheet name, or specific parameter code |
 expression|	Equation expression for computed series|
 notes|	User notes|
-|enabled|	Used to active or deactive calculations and presentation of data|
+|enabled|	Used to active or deactivate calculations and presentation of data|
 
 
 ![schema for pisces database](https://raw.githubusercontent.com/usbr/Pisces/master/Pisces_open/images/schema.png)
