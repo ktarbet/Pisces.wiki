@@ -5,8 +5,11 @@ The following is a guide for a _future_ feature based on existing code from the 
 
 
 [High Level Menu](#high-level-menu)
+
 [Manual Entry of flow measurement cross sections](#manual-entry-of-flow measurement-cross-sections)
+
 [Importing AquaCalc files](#importing-aquaCalc-files)
+
 [Selecting points for equation](#selecting-points-for-equation)
 
 
