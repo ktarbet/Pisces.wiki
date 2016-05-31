@@ -23,7 +23,7 @@ The following is a guide for a _future_ feature based on existing code from the 
 ![cross section plot](https://github.com/usbr/pisces/wiki/images/rating_cross_section.jpg)
 
 ### Importing AquaCalc files
-![aqua calc](https://github.com/usbr/pisces/wiki/images/rating_aquacalc.jpg)
+![aqua calc](https://github.com/usbr/pisces/wiki/images/rating_aqacalc.jpg)
 
 
 ### Selecting points for equation
