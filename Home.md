@@ -2,6 +2,10 @@
 
 [MySQL database setup](https://github.com/usbr/Pisces/wiki/mysql-setup)
 
+## Rating Tables
+[Rating Table development](https://github.com/usbr/Pisces/wiki/rating-tables)
+
+
 ## Web Services
 
 [Self hosting webservice setup](https://github.com/usbr/Pisces/wiki/webservice-setup)
