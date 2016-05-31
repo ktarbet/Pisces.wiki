@@ -27,5 +27,6 @@ The following is a guide for a _future_ feature based on existing code from the 
 
 
 ### Selecting points for equation
-Note: this includes Cooks-D statistic to help confirm outliers
+Note: this includes Cooks-D statistic to help confirm outliers.  Each water year has different color marks.
+
 ![aqua calc](https://github.com/usbr/pisces/wiki/images/rating_curve_equation.jpg)
