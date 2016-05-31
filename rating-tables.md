@@ -6,9 +6,9 @@ The following is a guide for a _future_ feature based on existing code from the 
 
 [High Level Menu](#high-level-menu)
 
-[Manual Entry of flow measurement cross sections](#manual-entry-of-flow measurement-cross-sections)
+[Manual Entry of flow measurement cross sections](#manual-entry-of-flow-measurement-cross-sections)
 
-[Importing AquaCalc files](#importing-aquaCalc-files)
+[Importing AquaCalc files](#importing-aquacalc-files)
 
 [Importing ADCP data](#importing-adcp-data)
 
@@ -30,7 +30,7 @@ The following is a guide for a _future_ feature based on existing code from the 
 
 
 ### Importing ADCP data
-![aqua calc](https://github.com/usbr/pisces/wiki/images/rating_adcp.jpg)
+![adcp](https://github.com/usbr/pisces/wiki/images/rating_adcp.jpg)
 
 
 ### Selecting points for equation
