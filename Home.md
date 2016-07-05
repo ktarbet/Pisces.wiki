@@ -1,3 +1,7 @@
+## Time Series Calculations
+
+[Calculations](https://github.com/usbr/Pisces/wiki/calculations)
+
 ## Server Setup
 
 [MySQL database setup](https://github.com/usbr/Pisces/wiki/mysql-setup)
