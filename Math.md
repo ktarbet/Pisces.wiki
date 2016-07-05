@@ -3,7 +3,7 @@ Contents
 
 ### [Writing Equations](#writing-equations)
 
-###[List of Pisces Functions](list-of-pisces-functions)
+### [List of Pisces Functions](#list-of-pisces-functions)
 
 
 #Writing Equations
