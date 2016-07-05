@@ -12,4 +12,28 @@ Jck_af|Jck_af	Underscore ‘_’ can be used
 Jck af|‘jck af’	Space separated names require double quotes in expressions
 Jck af: Jackson Lake acre-feet|	‘jck af’|The colon ‘:’ separates the alias used in equations from the longer description
 
+Please Don’t name your series the same as a function (see below) or one of the reserved words:  true or false.
+
+
+The time component is optional and simplified in the expressions.   The actual time stamp, such as ‘12-25-2001 23:59.00’, is not part of the expression.  Instead the DateTime parameter “t” is used.  Variations such as “t-1” for previous time step are often used.   Higher level operations such Read(t1,t2), or Calculate(t1,t2), or Update(t1,t2) provide actual DateTime ranges. Where:  t1 and t2 represent beginning and ending dates and times.
+
+
+Example 1: Compute approximate unregulated daily flow into a Reservoir 
+
+
+(Jck_AF[t-1] – Jck_AF[t])/1.98347 + Jck_QD
+
+Where: 
+•	Jck_AF is Jackson lake content series of data (acre-feet)
+•	Jck_QD  is daily outflow from Jackson Lake  (cfs)
+•	The JCK_QU series contains the expression above and represents the unregulated daily inflow to Jackson Lake.
+
+
+Example 3 : Convert  Fahrenheit to Celsius
+"5/9*(jackson-32)"   		
+
+
+In native Pisces the expressions are performed in memory using a recursive decent parser adapted for a mixture of scalar and time series data.   See Herbert Schidt’s C#: The Complete Reference (Chapter 26 2002) for an example of a recursive decent parser of parser.
+ 
+
 
