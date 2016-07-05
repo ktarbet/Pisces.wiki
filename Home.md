@@ -1,6 +1,7 @@
 ## Time Series Calculations
 
-[Calculations](https://github.com/usbr/Pisces/wiki/calculations)
+[Math](https://github.com/usbr/Pisces/wiki/math)
+[Dependencies](https://github.com/usbr/Pisces/wiki/dependencies)
 
 ## Server Setup
 
