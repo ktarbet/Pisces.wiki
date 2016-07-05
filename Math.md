@@ -1,4 +1,12 @@
-#Time Series Math
+
+Contents
+
+### [Writing Equations](#writing-equations)
+
+###[List of Pisces Functions](list-of-pisces-functions)
+
+
+#Writing Equations
 
 Besides importing different types of data you can calculate data in Pisces using a calculation Series.   From the Data Menu (or context menu) select ‘Add Calculation Series’.  You will then be prompted to enter a name for this series, units, and the equation.  
 
@@ -36,7 +44,8 @@ Example 3 : Convert  Fahrenheit to Celsius
 In native Pisces the expressions are performed in memory using a recursive decent parser adapted for a mixture of scalar and time series data.   See Herbert Schidt’s C#: The Complete Reference (Chapter 26 2002) for an example of a recursive decent parser of parser.
  
 
-# List of Pisces Functions
+#List of Pisces Functions
+
 Name |Description|Example usage
 ----| ----|-----
 TimeWeightedDailyAverage|Computes a Time weightedd daily average, by interpolating midnight values and performing numerical integration|Example: TimeWeightedDailyAverage(series1)
