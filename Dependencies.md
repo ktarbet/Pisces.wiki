@@ -6,3 +6,17 @@ This dependency feature is used:
   * when importing data from files with the [TimeSeriesImporter ](/usbr/Pisces/blob/master/TimeSeries/TimeSeriesImporter.cs) 
 
   * when running batch(cron) jobs the [TimeSeriesCalculator](/usbr/Pisces/blob/master/TimeSeries/TimeSeriesCalculator.cs) computes daily values each morning.
+
+  * when editing data in custom tools
+
+
+The following requirements determine what data should be checked for dependencies:
+
+ * When midnight data arrives Daily data is computed.
+
+ * when equations inputs are updated.
+
+
+
+
+
