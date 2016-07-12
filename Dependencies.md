@@ -1,4 +1,6 @@
 
+## Dependencies
+
 Pisces [TimeSeriesDependency ](/usbr/Pisces/blob/master/TimeSeries/TimeSeriesDependency.cs) class is used during calculations to determine if other calculations should be updated.
 
 This dependency feature is used:
@@ -16,7 +18,9 @@ The following requirements determine what data is checked for dependencies:
 
  * when equations inputs are updated.
 
+## Time Ranges in Dependent calculations
 
+ todo: daily data  (using properties)
 
 
 
