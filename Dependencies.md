@@ -10,7 +10,7 @@ This dependency feature is used:
   * when editing data in custom tools
 
 
-The following requirements determine what data should be checked for dependencies:
+The following requirements determine what data is checked for dependencies:
 
  * When midnight data arrives Daily data is computed.
 
