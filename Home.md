@@ -4,7 +4,7 @@
 
 [Dependencies](https://github.com/usbr/Pisces/wiki/dependencies)
 
-[Daily Calculator](https://github.com/usbr/Pisces/wiki/daily-calcs)
+[Daily Calculator](https://github.com/usbr/Pisces/wiki/daily-calculator)
 
 [Calculation Use Cases](https://github.com/usbr/Pisces/wiki/calc-use-cases)
 
