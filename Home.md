@@ -4,6 +4,8 @@
 
 [Dependencies](https://github.com/usbr/Pisces/wiki/dependencies)
 
+[Daily Calculator](https://github.com/usbr/Pisces/wiki/daily-calcs)
+
 ## Server Setup
 
 [MySQL database setup](https://github.com/usbr/Pisces/wiki/mysql-setup)
