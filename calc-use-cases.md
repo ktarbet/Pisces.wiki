@@ -1,5 +1,5 @@
 
-### time adjustments
+### calculation scenarios
 
 input|output|use case| description|adjustment
 ---|----- |----|---|---
