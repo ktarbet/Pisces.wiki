@@ -6,7 +6,8 @@
 
 [Daily Calculator](https://github.com/usbr/Pisces/wiki/daily-calcs)
 
-[Time Adjustments](https://github.com/usbr/Pisces/wiki/adjust-time)
+[Calculation Use Cases](https://github.com/usbr/Pisces/wiki/calc-use-cases)
+
 
 ## Server Setup
 
