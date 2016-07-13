@@ -1,7 +1,7 @@
 
 ### time adjustments
 
-input-interval|output-interval| use case | purpose/example   | adjustment
+input-time|output-time| use case | purpose/example   | adjustment
 ---|----- | ---- | --- | ---
 instant/daily|daily | HydrometServer --calculate-daily | data may be manually entered only twice a week so gaps may occur|  use DaysBack =10 (in series properties) to 'see' the new daily data
 instant/daily | instant/daily|editor tool  | re-compute selected data |  no adjustment- user picks dates in UI
