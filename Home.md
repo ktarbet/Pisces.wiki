@@ -6,6 +6,8 @@
 
 [Daily Calculator](https://github.com/usbr/Pisces/wiki/daily-calcs)
 
+[Time Adjustments](https://github.com/usbr/Pisces/wiki/adjust-time)
+
 ## Server Setup
 
 [MySQL database setup](https://github.com/usbr/Pisces/wiki/mysql-setup)
