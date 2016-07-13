@@ -16,6 +16,17 @@ In this example above daily calculations are performed for all series in the dat
 
 ## Design Notes
 
+### time adjustments
+
+time-interval| use case | purpose/example   | adjustment
+----- | ---- | --- | ---
+daily |batch HydrometServer | data may be manually entered twice a week |  use DaysBack =10 to 'see' the new data
+any | editor tool  | re-compute selected data |  no adjustment- user picks dates in UI
+instant| real-time data flow | compute streamflow using rating tables | no adjustment use dates of incoming data
+daily  | real-time data flow | compute daily values when midnight data arrives | compute the days involved
+
+
+
 
 
 
