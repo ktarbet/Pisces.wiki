@@ -1,7 +1,7 @@
 
 ### calculation scenarios
 
-Data can be imported in near real-time or edited with tools.  If data is imported dependent calculations are updated with the proper time ranges. If the data is withing the current day no dependencies are considered.
+Data can be imported in near real-time or edited with tools.  During the import dependent calculations are updated with the proper time ranges. Dependencies are not considered for the current day.
 
 scenario|dependency logic
 ---|---
