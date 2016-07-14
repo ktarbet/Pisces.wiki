@@ -1,6 +1,10 @@
 
 ### calculation scenarios
 
+Data can be imported in near real-time or edited with tools.  If data is imported dependent calculations are updated with the proper time ranges. If the data is withing the current day no dependencies are considered.
+
+The following tables lists the primary scenarios for editing or importing time series data.  These are all based on the HydrometServer program.  This core functionality is also in the [Pisces](https://github.com/usbr/Pisces/tree/master/PiscesUI) user interface.
+
 input|output|use case| description|adjustment
 ---|----- |----|---|---
 instant/daily|daily | HydrometServer --calculate-daily | data may be manually entered only twice a week so gaps may occur|  use DaysBack =10 (in series properties) to 'see' the new daily data
