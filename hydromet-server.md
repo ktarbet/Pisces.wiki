@@ -8,7 +8,7 @@ Calculations options when importing real-time data:
 
 Option|Description
 ---|---
-None|no calculations
-RealTime| compute real-time calculations, such as rating tables
-Daily| compute any dependent daily data
-DailyOnMidnight|compute daily values when midnight encountered
+dependency=none|no calculations
+dependency=realtime| compute real-time calculations, such as rating tables
+dependency=daily| compute any dependent daily data
+dependency=daily-midnight|compute daily values when midnight encountered
