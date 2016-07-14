@@ -19,6 +19,8 @@
 
 ## Web Services
 
+[PHP webservice](https://github.com/usbr/water-webservice)
+
 [Self hosting webservice setup](https://github.com/usbr/Pisces/wiki/webservice-setup)
 
 ## User Interface
