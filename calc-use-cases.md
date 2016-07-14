@@ -5,7 +5,7 @@ Data can be imported in near real-time or edited with tools.  If data is importe
 
 scenario|dependency logic
 ---|---
-15 minute import batch jobs | look for midnight values before computing daily dependencies
+real-time import batch jobs | look for midnight values before computing daily dependencies
 editing    | check for dependencies
 daily data batch job | check for dependencies
 
