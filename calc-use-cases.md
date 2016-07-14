@@ -3,6 +3,13 @@
 
 Data can be imported in near real-time or edited with tools.  If data is imported dependent calculations are updated with the proper time ranges. If the data is withing the current day no dependencies are considered.
 
+scenario|dependency logic
+---|---
+15 minute import batch jobs | look for midnight values before computing daily dependencies
+editing    | check for dependencies
+daily data batch job | check for dependencies
+
+
 The following tables lists the primary scenarios for editing or importing time series data.  These are all based on the HydrometServer program.  This core functionality is also in the [Pisces](https://github.com/usbr/Pisces/tree/master/PiscesUI) user interface.
 
 input|output|use case| description|adjustment
