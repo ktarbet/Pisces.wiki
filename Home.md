@@ -8,6 +8,8 @@
 
 [Calculation Use Cases](https://github.com/usbr/Pisces/wiki/calc-use-cases)
 
+[Hydromet Server](https://github.com/usbr/Pisces/wiki/hydromet-server)
+
 
 ## Server Setup
 
