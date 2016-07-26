@@ -25,7 +25,7 @@
 
 [Self hosting webservice setup](https://github.com/usbr/Pisces/wiki/webservice-setup)
 
-## User Interface
+## Scenario Management
 
 [Scenario \ Trace Analysis](https://github.com/usbr/Pisces/wiki/Trace-Analysis)
 
