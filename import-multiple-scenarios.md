@@ -10,3 +10,6 @@ The seriescatalog stores each series in a database table named:
 ```cs
 s.Table.TableName = (externalSiteID +"_"+ scenarioName).ToLower();
 ```
+
+
+![diagram showing model management files](https://github.com/usbr/pisces/wiki/images/model-management-tools.png)
