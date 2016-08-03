@@ -12,8 +12,11 @@ yum install epel-release wget libgdiplus mono-opt
 
  . /opt/mono/env.sh
  mozroots --import --machine --sync
+
  certmgr -ssl -m https://go.microsoft.com
+
  certmgr -ssl -m https://nugetgallery.blob.core.windows.net
+
  certmgr -ssl -m https://nuget.org
  
 
