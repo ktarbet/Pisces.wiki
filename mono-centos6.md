@@ -5,7 +5,17 @@
 cd /etc/yum.repos.d
 yum install epel-release
 wget https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/repo/epel-6/tpokorra-mono-opt-epel-6.repo
-yum install epel-release mono-opt wget
+yum install epel-release wget libgdiplus mono-opt
+
+##  Trust of NuGet may be required
+
+
+ . /opt/mono/env.sh
+ mozroots --import --machine --sync
+ certmgr -ssl -m https://go.microsoft.com
+ certmgr -ssl -m https://nugetgallery.blob.core.windows.net
+ certmgr -ssl -m https://nuget.org
+ 
 
 ## Build Pisces
 
@@ -15,7 +25,8 @@ cd Pisces
 . /opt/mono/env.sh
 
 
-
 Reference:
 
 https://copr.fedorainfracloud.org/coprs/tpokorra/mono-opt/
+
+http://stackoverflow.com/questions/15181888/nuget-on-linux-error-getting-response-stream
