@@ -39,9 +39,9 @@ cd Pisces
 
 . /opt/mono/env.sh
 
+./build.sh
 
 Reference:
 
 https://copr.fedorainfracloud.org/coprs/tpokorra/mono-opt/
-
 http://stackoverflow.com/questions/15181888/nuget-on-linux-error-getting-response-stream
