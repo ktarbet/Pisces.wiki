@@ -11,7 +11,12 @@ wget https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/repo/epel-6/tpokorra
 yum install epel-release wget libgdiplus mono-opt git
 
 ##  Trust of NuGet may be required
+```
+Restoring NuGet packages...
+                                To prevent NuGet from downloading packages during build, open the Visual Studio Options dialog, click on the Package Manager node and uncheck 'Allow NuGet to download missing packages'.
+                                WARNING: Error: TrustFailure (The authentication or decryption has failed.)
 
+```
 
  . /opt/mono/env.sh
 
@@ -27,8 +32,11 @@ yum install epel-release wget libgdiplus mono-opt git
 ## Build Pisces
 
 cd /home/pisces
+
 git clone https://github.com/usbr/Pisces.git
+
 cd Pisces
+
 . /opt/mono/env.sh
 
 
