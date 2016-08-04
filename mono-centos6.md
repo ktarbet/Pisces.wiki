@@ -4,8 +4,6 @@
 
 cd /etc/yum.repos.d
 
-yum install epel-release
-
 wget https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/repo/epel-6/tpokorra-mono-opt-epel-6.repo
 
 yum install epel-release wget libgdiplus mono-opt git
