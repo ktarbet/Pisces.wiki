@@ -5,9 +5,9 @@ Data can be imported in near real-time or edited with tools.  During the import 
 
 scenario|dependency logic
 ---|---
-real-time import batch jobs | look for midnight values before computing daily dependencies
-editing    | check for dependencies
-daily data batch job | check for dependencies
+real-time import batch jobs |  compute daily dependencies when previous days data arrives 
+editing    | optionally check for dependencies
+daily data batch job | always check for dependencies
 
 
 The following tables lists the primary scenarios for editing or importing time series data.  These are all based on the HydrometServer program.  This core functionality is also in the [Pisces](https://github.com/usbr/Pisces/tree/master/PiscesUI) user interface.
