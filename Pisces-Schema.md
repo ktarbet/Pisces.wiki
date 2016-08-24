@@ -95,6 +95,19 @@ The seriesproperties table is used to store series specific information.  This i
 |name| property name|
 |value|property value|
 
+## ParameterCatalog table
+
+The parameter catalog table is used to describe the parameters. The ID and timeinterval are linked to seriescatalog parameter, and timeinterval
+
+|column name | description|
+|-----------|------------|
+|id	|parameterID|
+|timeinterval| Daily, Irregular, Monthly, etc.|
+|units| acre-feet, cfs, 1000 af, etc..|
+|statistic|Avg,Sum,Inst,Max,Min, etc..|
+|name|description|
+
+
 
 Here is the SQLite command to create seriescatalog. 
 
