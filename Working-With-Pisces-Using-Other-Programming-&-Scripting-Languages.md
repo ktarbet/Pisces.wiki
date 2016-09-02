@@ -42,4 +42,4 @@ Get data for a time period from the jck_qd table
 
 Do Python stuff
 
-`print cursor.fetchall()  # or use fetchone()`
+`print cursor.fetchall()`
