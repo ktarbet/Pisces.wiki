@@ -13,3 +13,6 @@ To add USGS data which relies on the [USGS NWIS Web Services](http://waterservic
 This process is typical for all of the data import functions that rely on web-based data services.  The only things that will change is that you will have to specify inputs on the interface that are specific to the data service that you are importing data from.
 
 ###Adding Data From Local Files
+To add data using an Excel file accessible to your machine locally, you would need to select the _Excel Series_ option from the _Add Data_ menu option.  Doing so will open the series of interfaces shown below where you may (1) select your desired Excel file, (2) specify how your data is arranged with the file, and (3) select specific datasets to add to your Pisces database.
+
+<img src="https://github.com/usbr/pisces/wiki/images/exceladd.png"/>  
