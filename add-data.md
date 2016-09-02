@@ -9,3 +9,7 @@ You would need an internet connection to import data that rely on web-based data
 To add USGS data which relies on the [USGS NWIS Web Services](http://waterservices.usgs.gov/), you would need to select the _USGS Series from internet_ option from the _Add Data_ menu.  Doing so will open the interface shown below where you may specify the site number, time period, and data type for your desired dataset.  Once these required fields have been populated, clicking on _OK_ will import data from the USGS web service into your Pisces database.
 
 <img src="https://github.com/usbr/pisces/wiki/images/usgsadd.png"/>
+
+This process is typical for all of the data import functions that rely on web-based data services.  The only things that will change is that you will have to specify inputs on the interface that are specific to the data service that you are importing data from.
+
+###Adding Data From Local Files
