@@ -22,3 +22,5 @@ Pisces does a few things in between each of these steps. Once you select a file 
 * Column headers need to be unique values
 * Rows below the header row need to be a valid number; hard-coded or via an Excel equation
 * You may have multiple date columns so long as the headers are unique 
+
+This process is typical for all of the data import functions that rely on files accessible locally by your machine.  The only things that will change is that you will have to specify inputs on the custom interfaces that are specific to the file type that you are importing data from. Note that there may be other limitations based on your desired data type.
