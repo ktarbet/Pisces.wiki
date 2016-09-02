@@ -7,7 +7,7 @@ Load the SQLite R-package
 
 `sqlite <- dbDriver("SQLite")`
 
-Connect to the Pisces DB named HistoricalData.pdb
+Connect to the Pisces DB named tsdatabase.pdb
 
 `con = dbConnect(sqlite, dbname="C:/.../tsdatabase.pdb")`
 
@@ -28,7 +28,7 @@ Load the SQLite Python library
 
 `import sqlite3`
 
-Connect to the Pisces DB named HistoricalData.pdb
+Connect to the Pisces DB named tsdatabase.pdb
 
 `conn = sqlite3.connect("C:/.../tsdatabase.pdb")`
 
