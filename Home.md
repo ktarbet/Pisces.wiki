@@ -44,6 +44,8 @@
 ## Programming related documents
 [Using c# code to create and manage a Pisces database](Pisces-Programming)
 
+[Working with Pisces using other programming & scripting languages](Working-With-Pisces-Using-Other-Programming-&-Scripting-Languages)
+
 [Pisces timeseries programming language](Pisces-Programming-Language)
 
 [Pisces Database Schema](Pisces-Schema)
