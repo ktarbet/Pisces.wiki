@@ -1,3 +1,9 @@
+## Quick Guide
+
+[Startup](https://github.com/usbr/Pisces/wiki/startup)
+
+[Adding Data](https://github.com/usbr/Pisces/wiki/add-data)
+
 ## Time Series Calculations
 
 [Math](https://github.com/usbr/Pisces/wiki/math)
