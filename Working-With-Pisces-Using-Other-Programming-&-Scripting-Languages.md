@@ -13,7 +13,9 @@ Connect to the Pisces DB named tsdatabase.pdb
 
 Get data for a time period from the jck_qd table
 
-`s2 = dbGetQuery(con, "SELECT * FROM jck_qd WHERE datetime > '1980-01-01 00:00:00' AND datetime < '1980-12-31 00:00:00'")`
+`sql = "SELECT * FROM jck_qd WHERE datetime > '1980-01-01 00:00:00' AND datetime < '1980-12-31 00:00:00'"`
+
+`s2 = dbGetQuery(con, sql)`
 
 Do R stuff like plot
 
