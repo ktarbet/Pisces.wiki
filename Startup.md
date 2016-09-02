@@ -1,5 +1,7 @@
 ### Installation
-An installer file which installs the latest Pisces release is available for download at [http://www.usbr.gov/pn/hydromet/pisces/](http://www.usbr.gov/pn/hydromet/pisces/). 
+An installer file which installs the latest Pisces release is available for download at [http://www.usbr.gov/pn/hydromet/pisces/](http://www.usbr.gov/pn/hydromet/pisces/).  
+
+Installing Pisces is not necessary if you are compiling from the source code using Visual Studio.  Note that you would have to enable [NuGet Package Restore](https://docs.nuget.org/consume/package-restore) functionality and set the _Pisces_ project as the start-up project if you want to compile and open an instance of Pisces from the source code.
 
 ### Startup
 When you first open Pisces, it will try to access a Pisces database (*.pdb) file in C:\Users\_yourusername_\Documents\ named tsdatabase.pdb.  If this file is not found, Pisces will create this file for you.  
