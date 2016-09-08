@@ -81,7 +81,7 @@ notes|	User notes|
 |enabled|	Used to active or deactivate calculations and presentation of data|
 
 
-![schema for pisces database](https://raw.githubusercontent.com/usbr/Pisces/master/Pisces_open/images/schema.png)
+![schema for pisces database](https://github.com/usbr/pisces/wiki/images/schema.png)
 
 
 ## SeriesProperties Table
