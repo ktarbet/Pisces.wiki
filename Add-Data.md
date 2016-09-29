@@ -24,3 +24,25 @@ Pisces does a few things in between each of these steps. Once you select a file 
 * You may have multiple date columns so long as the headers are unique 
 
 This process is typical for all of the data import functions that rely on files accessible locally by your machine.  The only things that will change is that you will have to specify inputs on the custom interfaces that are specific to the file type that you are importing data from. Note that there may be other limitations based on your desired data type.
+
+###Adding RBMS Data
+
+RBMS data is imported from specifically formatted csv files.
+
+
+Standard RBMS Format:
+
+```
+DH-005-VC,1,1/5/2016 9:59,872.88
+DH-005-VC,2,1/5/2016 9:59,907.24
+DH-005-VC,3,1/5/2016 9:59,939.97
+DH-005-VC,4,1/5/2016 9:59,1027.41
+DH-006-VC,1,1/5/2016 9:53,871.45
+```
+
+Column 1:  location  i.e. drill hole.
+Column 2:  sub-location  i.e. riser
+Column 3: Date/Time
+Column 4: data
+
+ 
