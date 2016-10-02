@@ -21,4 +21,16 @@ The alarm_queue table is used to store alarms and allow communication between th
 |AlarmQueue Manager| Process records in alarm_queue with high level control of the asterisk PBX software. Start phone call outs and monitor status |
 |Asterisk |call a list of phone numbers until someone answers and acknowledges |
 
+The asterisk Database (DB) is used to pass parameters into the Asterisk dialplan.  This is done by the AlarmQueueManager using the command line CLI.  For example
+
+Set status:
+
+```asterisk -x "database put hydromet status busy" ```
+
+set a list of numbers:
+
+ asterisk -x "database put hydromet phone_list 18001234567-1000555-1212"
+
+
+
 
