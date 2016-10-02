@@ -19,6 +19,8 @@
 
 ## Alarm Notifications
 
+[Alarm Database Tables](https://github.com/usbr/Pisces/wiki/alarm-tables)
+
 ## Server Setup
 
 [MySQL database setup](https://github.com/usbr/Pisces/wiki/mysql-setup)
