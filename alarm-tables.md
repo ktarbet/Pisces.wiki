@@ -17,8 +17,8 @@ The alarm_queue table is used to store alarms and allow communication between th
 
 |Application|responsibility|
 |---|---|
-|Hydromet Server| determine if an alarm has occurred.  create record in alarm_queue manager|
-|AlarmQueue Manager| high level control asterisk PBX software. (start phone call outs and monitor status)
-|Asterisk |call a list of phone numbers untill somone answeres and acknowledgest |
+|Hydromet Server| Process incoming data and determine if an alarm has occurred.  Create record in alarm_queue manager (if current alarm does not already exist)|
+|AlarmQueue Manager| Process records in alarm_queue with high level control of the asterisk PBX software. Start phone call outs and monitor status |
+|Asterisk |call a list of phone numbers until someone answers and acknowledges |
 
 
