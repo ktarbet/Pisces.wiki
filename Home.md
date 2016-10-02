@@ -17,6 +17,8 @@
 [Hydromet Server](https://github.com/usbr/Pisces/wiki/hydromet-server)
 
 
+## Alarm Notifications
+
 ## Server Setup
 
 [MySQL database setup](https://github.com/usbr/Pisces/wiki/mysql-setup)
