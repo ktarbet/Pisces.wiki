@@ -29,7 +29,7 @@ Set status:
 
 set a list of numbers:
 
- asterisk -x "database put hydromet phone_list 18001234567-1000555-1212"
+ ```asterisk -x "database put hydromet phone_list 18001234567-10005551212"```
 
 
 
