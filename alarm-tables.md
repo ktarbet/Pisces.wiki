@@ -10,7 +10,7 @@ alarm_queue table
 |value| numeric value of parameter|
 |status|status of phone alerts in asterisk  e.g. (busy, confirmed,unconfirmed)|
 |confirmed_by|phone number/person that confirmed alert|
-|deleted|alarm is deleted (true,false)|
+|active|alarm is active (true,false)|
 |event_time|time alert first occurred|
  
 The alarm_queue table is used to store alarms and allow communication between the Data import process (HydrometServer) and asterisk controlling program (AlarmQueueManager).
