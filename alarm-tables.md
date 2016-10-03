@@ -9,6 +9,7 @@ alarm_queue table
 |parameter| parameter at the site e.g  (flow, temperature, forebay level)|
 |value| numeric value of parameter|
 |status|status of phone alerts in asterisk  e.g. (new,confirmed,unconfirmed)|
+|status_time|time status changed |
 |confirmed_by|phone number/person that confirmed alert|
 |active|alarm is active (true,false)|
 |event_time|time alert first occurred|
