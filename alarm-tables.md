@@ -8,7 +8,7 @@ alarm_queue table
 |siteid|site identifier reference to sitecatalog|
 |parameter| parameter at the site e.g  (flow, temperature, forebay level)|
 |value| numeric value of parameter|
-|status|status of phone alerts in asterisk  e.g. (busy, confirmed,unconfirmed)|
+|status|status of phone alerts in asterisk  e.g. (new,busy, confirmed,unconfirmed)|
 |confirmed_by|phone number/person that confirmed alert|
 |active|alarm is active (true,false)|
 |event_time|time alert first occurred|
