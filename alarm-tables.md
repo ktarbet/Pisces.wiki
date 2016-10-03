@@ -8,10 +8,9 @@ alarm_queue table
 |siteid|site identifier reference to sitecatalog|
 |parameter| parameter at the site e.g  (flow, temperature, forebay level)|
 |value| numeric value of parameter|
-|status|status of phone alerts in asterisk  e.g. (new,confirmed,unconfirmed)|
+|status|status of phone alerts in asterisk  e.g. (new,confirmed,unconfirmed,cleared)|
 |status_time|time status changed |
 |confirmed_by|phone number/person that confirmed alert|
-|active|alarm is active (true,false)|
 |event_time|time alert first occurred|
  
 The alarm_queue table is used to store alarms and allow communication between the Data import process (HydrometServer) and asterisk controlling program (AlarmQueueManager).
