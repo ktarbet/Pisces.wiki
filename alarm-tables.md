@@ -12,7 +12,7 @@ alarm_phone_queue table
 |status_time|time status changed |
 |confirmed_by|phone number/person that confirmed alert|
 |event_time|time alert first occurred|
-|priority|priority of calls priority of 1 is higher than priority 10|
+|priority|priority of calls.  Priority of 1 is higher than priority 10|
  
 The alarm_queue table is used to store alarms and allow communication between the Data import process (HydrometServer) and asterisk controlling program (AlarmQueueManager).
 
