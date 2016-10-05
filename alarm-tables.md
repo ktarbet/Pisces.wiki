@@ -1,10 +1,10 @@
 
-alarm_queue table
+alarm_phone_queue table
 
 |column name | description |
 |---|---|
 |id|integer primary key|
-|alarm_group|reference to list of email and phone numbers via alarm_recipients table|
+|phone_numbers|list of phone numbers to call|
 |siteid|site identifier reference to sitecatalog|
 |parameter| parameter at the site e.g  (flow, temperature, forebay level)|
 |value| numeric value of parameter|
@@ -27,6 +27,23 @@ alarm_recipient table
 |phone|phone number|
 |name|name for  phone number|
 |email|email address|
+
+
+alarm_group_names table
+
+|column name | description |
+|---|---|
+|alarm_group|grouping FK to alarm_recipient_table|
+|name|name of this group|
+
+
+alarm_scripts table
+
+|column name | description |
+|---|---|
+|id|integer primary key|
+|text| message to be converted to wav file|
+|filename|filename for wav file (includes extension)|
 
 
 
