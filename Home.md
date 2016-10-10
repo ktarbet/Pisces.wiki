@@ -17,8 +17,10 @@
 [Hydromet Server](https://github.com/usbr/Pisces/wiki/hydromet-server)
 
 
-## Alarm Notifications
+## Alarm Phone and email/txt Notifications
 
+[Alarm Description](https://github.com/usbr/Pisces/wiki/alarm-description)
+[Alarm Setup](https://github.com/usbr/Pisces/wiki/alarm-setup)
 [Alarm Database Tables](https://github.com/usbr/Pisces/wiki/alarm-tables)
 
 ## Server Setup
