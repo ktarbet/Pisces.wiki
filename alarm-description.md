@@ -1,7 +1,13 @@
 
 ## Phone Alarm Description
 
- 
+The phone alarm feature is used to make phone calls when a river rises to flood stage for example.
+
+A simple language is use to define conditions that trigger an alert.
+
+
+
+
 The alarm system has three main components: 1) HydrometServer, 2) AlarmQueueManager, 3)asterisk.  These three componets communicat with eachother using database tables.
 
  
