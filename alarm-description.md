@@ -5,6 +5,17 @@ The phone alarm feature is used to make phone calls when a river rises to flood 
 
 A simple language is use to define conditions that trigger an alert.
 
+TODO screen shot of series properties with Alarm Tab selected.
+
+Language examples:
+
+|example | description|
+|---|---|
+|above 4198.20 | water level above 4198.20' will trigger an alert|
+|below 3.0 | battery voltage is below 3 volts|
+|dropping 0.25|  water level dropping more that 0.25 feet / 15 minutes|
+|rising 1.0 | water level rising more than 1.0 feet / 15 minutes|
+
 
 
 
