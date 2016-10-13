@@ -15,6 +15,7 @@ Language examples:
 |below 3.0 | battery voltage is below 3 volts|
 |dropping 0.25|  water level dropping more that 0.25 feet / 15 minutes|
 |rising 1.0 | water level rising more than 1.0 feet / 15 minutes|
+| above 5338.00 or dropping 0.25|  water is above 5338.00' or dropping 0.25 feet/15 minutes|
 
 
 
