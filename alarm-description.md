@@ -22,6 +22,9 @@ Language examples:
 
 The alarm system has three main components: 1) HydrometServer, 2) AlarmQueueManager, 3)asterisk.  These three componets communicat with eachother using database tables.
 
+![paper design alarm check](https://github.com/usbr/pisces/wiki/images/alarm_check_paper_design.jpg)
+
+
  
 HydrometServer.exe imports data from different sources.  When data is imported that indicates an alarm (Based on the pisces configuration). HydrometSever creates an alarm record in the table alarm_phone_queue.
 
