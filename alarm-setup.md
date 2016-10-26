@@ -20,7 +20,6 @@ This tab can generate new sound files for newly created sites and these files ca
 * Hydromet Server
 * Alarm Queue Manager
 * Asterisk
-* Testing
 
 ### AlarmQueueManager
 
