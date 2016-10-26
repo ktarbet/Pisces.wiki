@@ -1,5 +1,3 @@
-![Define Alarm Tab](https://github.com/usbr/pisces/wiki/images/test-alarm-definition.JPG)
-	
 ## Setup
 
 * Pisces database
@@ -194,3 +192,4 @@ Configure sound files for asterisk.  Use the Pisces windows user interface to co
 Select the Alarm Manager from the tools menu. Copy the generate wav files to /var/lib/asterisk/sounds/hydromet
 
 ##Testing
+The Define Alarm tab on the Alarm Management window allows testing for alarm definitions. The table row must be filled out completely and selected before the test button, value, and contact list can be modified. The information in the table can be saved to the database as long as each cell constraints are not violated. 
