@@ -14,7 +14,7 @@ This tab allows the setup for groups of those who will be notified for an alarm.
 ##Sound Files Tab
 This tab can generate new sound files for newly created sites and these files can be copied into the directory that asterisk uses for the calls.
 
-## Setup
+#Initial Alarm Setup
 
 * Pisces database
 * Hydromet Server
