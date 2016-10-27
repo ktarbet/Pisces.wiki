@@ -6,12 +6,15 @@ The Define Alarm tab on the Alarm Management window allows testing for alarm def
 The test button will initiate a phone call to the provided list and the value entered will be used as the alarm value in the phone call. 
 
 ##Alarms Tab
+![Alarms](https://github.com/usbr/Pisces/wiki/images/alarms-tab.JPG)
 This tab window displays the current active alarms and a history of prior alarms. Details about the alarm can be monitored and once the alarm is confirmed the cell "confirmed by" will show who acknowledged the alarm.
 
 ##Setup Tab
+![Setup](https://github.com/usbr/Pisces/wiki/images/setup-tab.JPG)
 This tab allows the setup for groups of those who will be notified for an alarm. 
 
 ##Sound Files Tab
+![Sound Files](https://github.com/usbr/Pisces/wiki/images/sound-files-tab.JPG)
 This tab can generate new sound files for newly created sites and these files can be copied into the directory that asterisk uses for the calls.
 
 #Initial Alarm Setup
