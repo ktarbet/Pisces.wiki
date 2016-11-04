@@ -5,8 +5,7 @@ The phone alarm feature is used to make phone calls when a river rises to flood 
 
 A simple language is use to define conditions that trigger an alert.
 
-TODO screen shot of series properties with Alarm Tab selected.
-
+ 
 Language examples:
 
 |example | description|
