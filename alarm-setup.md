@@ -33,10 +33,19 @@ Edit the AlarmQueueManager.exe.config for your database and asterisk setup.  set
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <appSettings>
-    <add key="asterisk_executable" value="/usr/sbin/asterisk" />
+    <add key="asterisk_executable" value="/usr/sbin/asterisk"/>
+    <add key="pbx_username" value="asterisk"/>
+    <add key="pbx_password" value=""/>
+    <add key="pbx_callerid" value="Hydromet &lt;(208) 555-1111&gt;" />
+    <add key="pbx_channel_prefix" value="SIP/pn" />
+    <add key="pbx_context" value="hydromet" />
+    <add key="pbx_extension" value="main" />
+    <add key="pbx_priority" value="1" />
+
     <add key="PostgresServer" value="lrgs2"/>
     <add key="PostgresDatabase" value="timeseries"/>
     <add key="PostgresUser" value="hydromet"/>
+
   </appSettings>
 </configuration>
 
