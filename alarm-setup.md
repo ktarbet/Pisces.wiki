@@ -40,7 +40,7 @@ Edit the AlarmQueueManager.exe.config for your database and asterisk setup.  set
     <add key="pbx_channel_prefix" value="SIP/pn" />
     <add key="pbx_context" value="hydromet" />
     <add key="pbx_extension" value="main" />
-    <add key="pbx_priority" value="1" />
+
 
     <add key="PostgresServer" value="lrgs2"/>
     <add key="PostgresDatabase" value="timeseries"/>
