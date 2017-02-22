@@ -44,18 +44,27 @@ Edit the HydrometServer .exe.config for your database and asterisk setup.
 
 ```
 pbx_server is the linux host running asterisk.
+
 pbx_username is linux login name used to copy call files.
+
 pbx_ssh_key is ssh key used to copy call files
+
 pbx_callerid is caller id for phone calls
+
 pbx_channel_prefix is use for to connect your asterisk to a specific VOIP system. (define in asterisk sip.conf)
+
 pbx_context is asterisk context in extensions.conf
+
 pbx_extension is asterisk extension in extensions.conf
+
 ProcessAlarms is a switch to enable Hydromet server to check for alarms.
 
 
 ###Asterisk
 
-Asterisk runs on a linux server (this could be a virtual machine). These instructions are for CentOS 7 - We use a software called ansible to simplify and automate the installation.  Installation for other distributions of linux is described in "Asterisk The Definitive Guide"  4th Edition.
+The following are instructions to setup a linux server with asterisk installed. This example is for CentOS 7.
+
+The linux server could be a virtual machine.  Ansible is used to simplify and automate the installation.  Installation for other distributions of linux is described in "Asterisk The Definitive Guide"  4th Edition.
 
 Basic Server setup with ansible
 
@@ -102,7 +111,7 @@ allowguest=no
 srvlookup=yes
 udpbindaddr=0.0.0.0
 tcpenable=no
-callerid="Hydromet" <123456789>
+callerid="Hydromet" <(111) 555-1111>
 
 ; office phone system
 [pn]  
@@ -127,7 +136,7 @@ configure /etc/asterisk/extensions.conf for asterisk
 ;Context: hydromet
 ;Extension: main
 ;Priority: 1
-;CallerID: Hydromet <(208) 555-1111>
+;CallerID: Hydromet <(111) 555-1111>
 ;Set: siteid=beu
 ;Set: parameter=fb
 ;Set: value=5432.1
