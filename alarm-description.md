@@ -19,6 +19,15 @@ Language examples:
 
 The alarm system has two main components: HydrometServer, and asterisk.  These components communicate with each other using the database table alarm_phone_queue.
 
+
+|Application|responsibility|
+|---|---|
+|Hydromet Server| Process incoming data and determine if an alarm has occurred.  Create records in alarm_phone_queue  (if current alarm does not already exist and cleared)|
+|Hydromet Server| create call files for records in alarm_phone_queue (rotating different phone numbers), copies these files to the asterisk server |
+|Asterisk |call the phone number, in a call file, asking someone to accept the call and acknowledge it. update status in alarm_phone_queue |
+
+
+
 While HydrometServer imports data it checks for alarms.  When an alarm is found a record is created in the alarm_phone_queue table.   The records in this table are converted to asterisk call files.  A call file is copied to the asterisk system in the directory:  /var/spool/asterisk/outgoing/. When call files are put in that directory the asterisk system creates a phone call using the dialplan in [extensions.conf](https://github.com/usbr/Pisces/blob/v3/TimeSeries/Alarms/extensions.conf).   During the phone call asterisk updates the status of the phone call in the tables alarm_phone_queue, and in alarm_log.
 
 Example Call File
