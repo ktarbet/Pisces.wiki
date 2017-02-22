@@ -60,8 +60,8 @@ alarm_log table
 |Application|responsibility|
 |---|---|
 |Hydromet Server| Process incoming data and determine if an alarm has occurred.  Create records in alarm_phone_queue  (if current alarm does not already exist and cleared)|
-|Hydromet Server| create call files for records in alarm_phone_queue, copies these files to the asterisk server |
-|Asterisk |call a list of phone numbers until someone answers and acknowledges. update status in alarm_phone_queue |
+|Hydromet Server| create call files for records in alarm_phone_queue (rotating different phone numbers), copies these files to the asterisk server |
+|Asterisk |call the phone number, in a call file, asking someone to accept the call and acknowledge it. update status in alarm_phone_queue |
 
 
 
