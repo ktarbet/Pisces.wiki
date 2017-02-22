@@ -17,45 +17,30 @@ Language examples:
 | above 5338.00 **or** dropping 0.25|  water is above 5338.00' or dropping 0.25 feet/15 minutes|
 
 
+The alarm system has two main components: HydrometServer, and asterisk.  These components communicate with each other using the database table alarm_phone_queue.
+
+While HydrometServer imports data it checks for alarms.  When an alarm is found a record is created in the alarm_phone_queue table.   The records in this table are converted to asterisk call files.  A call file is copied to the asterisk system in the directory:  /var/spool/asterisk/outgoing/. When call files are put in that directory the asterisk system creates a phone call using the dialplan in [extensions.conf](https://github.com/usbr/Pisces/blob/v3/TimeSeries/Alarms/extensions.conf).   During the phone call asterisk updates the status of the phone call in the tables alarm_phone_queue, and in alarm_log.
+
+Example Call File
+------------
+```
+Channel: SIP/pn/5272
+Context: hydromet
+Extension: main
+Priority: 1
+CallerID: Hydromet <(208) 555-1111>
+Set: siteid=beu
+Set: parameter=fb
+Set: value=5432.1
+Set: id=3
+Set: phone=5272
+```
+
+Channel defines the phone number to call and technology in the asterisk system to make the call.  Context and extension defines the location in the dial plan to make the phone call.
+
+The variables such as: "Set: siteid=beu"  define specific data so the phone call can be more specific.  The id=3 defines a specific row in the alarm_phone_queue for updates.
 
 
-The alarm system has three main components: 1) HydrometServer, 2) AlarmQueueManager, 3)asterisk.  These three componets communicat with eachother using database tables.
-
-![paper design alarm check](https://github.com/usbr/pisces/wiki/images/alarm_check_paper_design.jpg)
 
 
  
-HydrometServer.exe imports data from different sources.  When data is imported that indicates an alarm (Based on the pisces configuration). HydrometSever creates an alarm record in the table alarm_phone_queue.
-
-AlarmQueueManager monitors the table alarm_phone_queue for alarms.  When a record is inserted from HydrometServer with status='new'. AlarmQueue Manager iniatiates an phone call-out list by passing multiple parameters to the asterisk database then activates an asterisk extension. AlarmQueueManager interacts with asterisk using the Asterisk command line interface (CLI). 
-
-Here is the sequence of events:
-
-	* Clear the phone line
-	* Clear previous parameters
-	* Sets parameters. example:  (asterisk -x "database put hydromet status busy")
-	* sets a list of phone numbers to call
-      * tells asterisk to start calling ( asterisk -x "channel originate local/boia_emm@hydromet_groups extension")
-      * monitors progress of calling and updates the alarm_phone_queue table
-      * if some acknowledges the alarm update the alarm_queue_manager table.
-	* if nobody answers, or 15 minutes passes, repeat the process again.
-	
-	
-Asterisk has a built in SQLite database that is used to share data between the asterisk process and the AlarmQueueManager.
-AlarmQueueManager sets variables in the SQLite database using the command line interface such as:
-
-``` asterisk -x "database put hydromet phone1 915554444 ```
-
-AlarmQueueManager reads status from the SQLite database in a similar manner:
-
-``` asterisk -x "database show hydromet status" ```
-    
-    
-Asterisk reads and writes to the SQLite database using the dialplan database application.
-``` 
-[log_status]
-exten => start,1,NoOp(log)
-  same => n,Set(DB(hydromet/status)=${ARG1})
-  same => n,Set(DB(hydromet/status_time)=${STRFTIME(${EPOCH},,%Y-%m-%d %H:%M:%S)} )
-  same => n,Return()
-```
