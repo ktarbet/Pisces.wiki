@@ -15,7 +15,7 @@ alarm_phone_queue table
 |status_time|time status changed |
 |confirmed_by|phone number/person that confirmed alert|
 |event_time|time alert first occurred|
-|cleared|boolean to indicate alarm is cleared. True allows new alarms to occur at this site|
+|active|boolean to indicate alarm is active. (allows preventing duplicates) |
  
 The alarm_phone_queue table is used to store alarms and allow communication between the Data import process (HydrometServer) and asterisk.
 
