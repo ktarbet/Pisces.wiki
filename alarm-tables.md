@@ -11,7 +11,7 @@ alarm_phone_queue table
 |siteid|site identifier reference to sitecatalog|
 |parameter| parameter at the site e.g  (flow, temperature, forebay level)|
 |value| numeric value of parameter|
-|status|status of phone alerts in asterisk  e.g. (new,confirmed,unconfirmed,cleared)|
+|status|status of phone alerts in asterisk  e.g. (new,confirmed,unconfirmed)|
 |status_time|time status changed |
 |confirmed_by|phone number/person that confirmed alert|
 |event_time|time alert first occurred|
