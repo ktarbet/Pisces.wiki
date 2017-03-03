@@ -10,3 +10,13 @@ update seriescatalog set siteid = split_part(tablename,'_',2) where siteid=''
 
 ```
 
+## set parameter
+
+```sql
+update seriescatalog set parameter= split_part(tablename,'_',3) where parameter='' 
+    and isfolder =0 and position('_' in tablename) >2
+
+```
+
+
+
