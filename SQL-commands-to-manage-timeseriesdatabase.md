@@ -1,5 +1,9 @@
 
+## set readonly permissions to all tables
 
+```sql
+GRANT SELECT ON ALL TABLES IN SCHEMA hydromet TO grp_readonly;
+```
 
 ## Set siteid 
 This is based on splitting tablename (taking second component). For example extract 'siteid' from daily_siteid_flow
