@@ -41,7 +41,7 @@ Example 3 : Convert  Fahrenheit to Celsius
 "5/9*(jackson-32)"   		
 
 
-In native Pisces the expressions are performed in memory using a recursive decent parser adapted for a mixture of scalar and time series data.   See Herbert Schidt’s C#: The Complete Reference (Chapter 26 2002) for an example of a recursive decent parser of parser.
+In native Pisces the expressions are performed in memory using a recursive decent parser adapted for a mixture of scalar and time series data.   See [Herbert Schildt’s](http://www.herbschildt.com/) C#: The Complete Reference (Chapter 26 2002) for an example of a recursive decent parser of parser.
  
 
 #List of Pisces Functions
