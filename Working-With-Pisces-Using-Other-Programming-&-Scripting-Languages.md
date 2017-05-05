@@ -1,6 +1,6 @@
 You may connect to a Pisces database using other programming and scripting languages.  This guide shows some code snippets for how to connect to, query, and work with a Pisces database using the default SQLite database package.
 
-###R
+### R
 Load the SQLite R-package
 
 `library("RSQLite")`
@@ -25,7 +25,7 @@ Do R stuff like plot
 
 `lines(y)`
 
-###Python
+### Python
 Load the SQLite Python library
 
 `import sqlite3`
