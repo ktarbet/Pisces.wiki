@@ -12,9 +12,10 @@ Language examples:
 |---|---|
 |above 4198.20 | water level above 4198.20' will trigger an alert|
 |below 3.0 | battery voltage is below 3 volts|
-|dropping 0.25|  water level dropping more that 0.25 feet / 15 minutes|
-|rising 1.0 | water level rising more than 1.0 feet / 15 minutes|
-| above 5338.00 **or** dropping 0.25|  water is above 5338.00' or dropping 0.25 feet/15 minutes|
+|dropping 0.25|  water level dropping more that 0.25 feet / hour|
+|rising 1.0 | water level rising more than 1.0 feet / hour|
+
+
 
 
 The alarm system has two main components: HydrometServer, and asterisk.  These components communicate with each other using the database table alarm_phone_queue.
