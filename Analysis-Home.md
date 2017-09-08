@@ -15,5 +15,5 @@ This page outlines the use of the Time-Series Analysis features available in Pis
 
 
 <a href=https://github.com/usbr/pisces/wiki/images/AnalysisHome1.png>
-<img src="https://github.com/usbr/pisces/wiki/images/AnalysisHome1.png" width="50%" height="50%"/>
+<img src="https://github.com/usbr/pisces/wiki/images/AnalysisHome1.png" width="75%" height="75%"/>
 </a>
