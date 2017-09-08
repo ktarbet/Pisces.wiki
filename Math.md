@@ -48,7 +48,7 @@ In native Pisces the expressions are performed in memory using a recursive decen
 
 Name |Description|Example usage
 ----| ----|-----
-If|performs if/else statement.  if(Series,value1,value2). Series values that are >0 get value 1 else value2| If( emi_zs, RectangularContractedWeir(emi_gh,3.0),GenericWeir(emi_gh,0.07175,64.49,1.742) )
+If|performs if/else statement.  If(Series,value1,value2). Series values that are >0 get value 1 else value2. Alternate form all arguments are series If(Series series, Series thenValue, Series elseValue) | If( emi_zs, RectangularContractedWeir(emi_gh,3.0),GenericWeir(emi_gh,0.07175,64.49,1.742) )
 TimeWeightedDailyAverage|Computes a Time weightedd daily average, by interpolating midnight values and performing numerical integration|Example: TimeWeightedDailyAverage(series1)
 DailyMax|Computes a daily maximum.  The input data should have a interval smaller than daily|Example: DailyMax(series1)
 DailyMin|Computes a daily minimum.  The input data should have a interval smaller than daily|Example: DailyMin(series1)
