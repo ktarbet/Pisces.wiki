@@ -14,6 +14,6 @@ This page outlines the use of the Time-Series Analysis features available in Pis
 * [Trace Analysis](Analysis-Traces)
 
 
-<a href=https://github.com/usbr/hdbpoet/wiki/images/AnalysisHome1.png>
-<img src="https://github.com/usbr/hdbpoet/wiki/images/AnalysisHome1.png" width="50%" height="50%"/>
+<a href=https://github.com/usbr/pisces/wiki/images/AnalysisHome1.png>
+<img src="https://github.com/usbr/pisces/wiki/images/AnalysisHome1.png" width="50%" height="50%"/>
 </a>
