@@ -17,7 +17,7 @@ Name in Pisces|Example use in equation|Description
 ----| ----|-----
 Series1|Series1*1.98347|Convert cfs to acre feet/day
 Jck_af|Jck_af	Underscore ‘_’ can be used
-Jck af|‘jck af’	Space separated names require double quotes in expressions
+Jck af|‘jck af’	Space separated names require quotes in expressions
 Jck af: Jackson Lake acre-feet|	‘jck af’|The colon ‘:’ separates the alias used in equations from the longer description
 
 Please Don’t name your series the same as a function (see below) or one of the reserved words:  true or false.
@@ -48,6 +48,7 @@ In native Pisces the expressions are performed in memory using a recursive decen
 
 Name |Description|Example usage
 ----| ----|-----
+If|performs if/else statement.  if(Series,value1,value2). Series values that are >0 get value 1 else value2| If( emi_zs, RectangularContractedWeir(emi_gh,3.0),GenericWeir(emi_gh,0.07175,64.49,1.742) )
 TimeWeightedDailyAverage|Computes a Time weightedd daily average, by interpolating midnight values and performing numerical integration|Example: TimeWeightedDailyAverage(series1)
 DailyMax|Computes a daily maximum.  The input data should have a interval smaller than daily|Example: DailyMax(series1)
 DailyMin|Computes a daily minimum.  The input data should have a interval smaller than daily|Example: DailyMin(series1)
