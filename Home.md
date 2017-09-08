@@ -4,16 +4,7 @@
 
 [Adding Data](https://github.com/usbr/Pisces/wiki/add-data)
 
-## Analysis Tools
-
-Exceedance
-
-Summary Hydrograph
-
-Correlation
-
- 
-
+## [Analysis Tools](Analysis-Home)
 
 ## Time Series Calculations
 
@@ -55,7 +46,7 @@ Correlation
 
 ## Scenario Management
 
-[Scenario \ Trace Analysis](https://github.com/usbr/Pisces/wiki/Trace-Analysis)
+[Scenario \ Trace Analysis](https://github.com/usbr/Pisces/wiki/Analysis-Traces)
 
 [Import Multiple Scenarios using Excel Config](https://github.com/usbr/Pisces/wiki/import-multiple-scenarios)
 
