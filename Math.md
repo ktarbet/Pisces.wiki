@@ -10,7 +10,7 @@ Contents
 
 Besides importing different types of data you can calculate data in Pisces using a calculation Series.   From the Data Menu (or context menu) select ‘Add Calculation Series’.  You will then be prompted to enter a name for this series, units, and the equation.  
 
-The equations you write will reference data you already have imported to Pisces.  The Series name in the Pisces tree can be used like a variable in time series equations.  (There is another method to define equations using table names not described here)  The name must begin with a letter, can contain numbers and the underscore (`_`) .   If your Series name has a space you will need to wrap it in single quotes in the expressions where it is used.  The table below shows examples of naming a series for use in an equation.
+The equations you write will reference other data in Pisces.  The Series name in the Pisces tree can be used like a variable in time series equations.  (There is another method to define equations using table names not described here)  The name must begin with a letter, can contain numbers and the underscore (`_`) .   If your Series name has a space you will need to wrap it in single quotes in the expressions where it is used.  The table below shows examples of naming a series for use in an equation.
 
 
 Name in Pisces|Example use in equation|Description
