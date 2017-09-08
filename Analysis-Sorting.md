@@ -14,11 +14,11 @@ Time Window Options
 * This option group is fairly self explanatory. You may select a time range filter for the data you want to include in your hydrograph. Selecting the _period-of-record_ option will read all the data within your database for inclusion in the hydrograph.
 
 Summary
-* You may choose to summarize your data by performing aggregations on an annual tim-step given these options. Note that this option will not do anything if your data is already at a yearly time-step.
-* As an example, if you have daily data for reservoir release volumes, selecting sum from this option group will first calculate a total annual release volume before building the distribution funtion.
+* You may choose to summarize your data by performing aggregations on an annual time-step given these options. Note that this option will not do anything if your data is already at a yearly time-step.
+* As an example, if you have daily data for reservoir release volumes, selecting sum from this option group will first calculate a total annual release volume before building the distribution function.
 
 Year Type & Range
-* This one is also fairly self explanatory. You can either display your data in water years (Oct-Sep), calendar years (Jan-Dec), or a custom range of your choosing.
+* This one doesn't really do anything for this analysis type.
 
 ## Usage
 
