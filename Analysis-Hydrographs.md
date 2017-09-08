@@ -5,7 +5,7 @@ The Hydrograph Analysis feature can summarize a Series by exposing your data's p
 The options available for this analysis feature is shown below. An explanation of what each option does directly follows.
 
 <a href=https://github.com/usbr/pisces/wiki/images/AnalysisHydrograph1.png>
-<img src="https://github.com/usbr/pisces/wiki/images/AnalysisHydrograph1.png" width="50%" height="50%"/>
+<img src="https://github.com/usbr/pisces/wiki/images/AnalysisHydrograph1.png" width="75%" height="75%"/>
 </a>
 
 ## Options
@@ -28,5 +28,5 @@ Year Type
 Using the hydrograph analysis option on some daily data for Lake Mohave water surface elevation show the results below. The hydrograph uses the 10-50-90 percentile options for the time range, plots an additional line for the current year (2017), and uses the time range from 01JAN1975 to 01SEP2017. The raw data is shown on top and the resulting hydrograph is shown on the bottom.
 
 <a href=https://github.com/usbr/pisces/wiki/images/AnalysisHydrograph2.png>
-<img src="https://github.com/usbr/pisces/wiki/images/AnalysisHydrograph2.png" width="50%" height="50%"/>
+<img src="https://github.com/usbr/pisces/wiki/images/AnalysisHydrograph2.png" width="75%" height="75%"/>
 </a>
