@@ -22,5 +22,11 @@ update seriescatalog set parameter= split_part(tablename,'_',3) where parameter=
 
 ```
 
+## select series that are not listed in the sitecatalog with type='agrimet'
 
+```sql
+select siteid,parameter from seriescatalog 
+ WHERE isfolder=0 and siteid  in ( select siteid from sitecatalog where type <>'agrimet')
+
+```
 
