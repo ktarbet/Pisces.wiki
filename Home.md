@@ -56,7 +56,7 @@
 
 [Working with Pisces using other programming & scripting languages](Working-With-Pisces-Using-Other-Programming-&-Scripting-Languages)
 
-[Handy SQL (postgresql) commands to manage the time series database](SQL-commands-to-manage-timeseriesdatabase)
+[Handy SQL (postgresql) commands to manage the time series database](https://github.com/usbr/Pisces/wiki/SQL-commands-to-manage-timeseriesdatabase--(-tested-with-postgresql))
 
 [Pisces timeseries programming language](Pisces-Programming-Language)
 
