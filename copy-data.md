@@ -12,7 +12,7 @@ To create a bulk copy using the above template fro all AgriMet sites use the fol
 
 select 
 'mono HydrometServer.exe --copy-daily='
-||tablename||' --source="Server=locahost;user id=ktarbet;database=timeseries"'
+||tablename||' --source="Server=remotehostname;user id=ktarbet;database=timeseries"'
 ||' --compare --t1=1900-01-01 ' 
 ||' --t2=2017-12-20  --debug'  cmd
 
