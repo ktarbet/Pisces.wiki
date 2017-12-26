@@ -4,6 +4,8 @@
 
 [Adding Data](https://github.com/usbr/Pisces/wiki/add-data)
 
+[Copy Data From another Database](https://github.com/usbr/Pisces/wiki/copy-data)
+
 ## [Analysis Tools](Analysis-Home)
 
 ## Time Series Calculations
