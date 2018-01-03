@@ -68,3 +68,16 @@ and B.parameter in ('batvolt','lenerr','power','msglen','timeerr','parity','batt
 ```
 
 
+## find orphan tables (defined in PostgreSQL, but not in the Pisces seriescatalog) 
+
+```sql
+
+SELECT table_schema,table_name, tablename
+FROM information_schema.tables A LEFT join seriescatalog S on A.table_name = s.tablename
+where
+table_schema = 'hydromet'
+and table_type = 'BASE TABLE'
+and ( table_name like 'instant_%' or table_name like 'daily_%')  
+and s.tablename is null
+ORDER BY table_schema,table_name;
+
