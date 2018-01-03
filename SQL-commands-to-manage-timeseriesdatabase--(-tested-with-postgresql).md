@@ -81,3 +81,17 @@ and ( table_name like 'instant_%' or table_name like 'daily_%')
 and s.tablename is null
 ORDER BY table_schema,table_name;
 
+```
+
+
+## find parameters not defined in parametercatalog
+
+```sql
+
+select siteid,"parameter", ( select name from parametercatalog P where P.id=A.parameter and P.timeinterval ='Irregular' ) as name  
+ from alarm_definition A 
+ order by name 
+
+
+```
+
