@@ -84,7 +84,7 @@ ORDER BY table_schema,table_name;
 ```
 
 
-## find parameters not defined in parametercatalog
+## find parameters not defined in parametercatalog (but used in alarms)
 
 ```sql
 
