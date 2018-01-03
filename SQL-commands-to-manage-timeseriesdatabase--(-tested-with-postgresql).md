@@ -48,3 +48,23 @@ select sc.id,sc.parentid,sc.name,sc.isfolder, sc.tablename, t.depth+1,
 
 ```
 
+
+## generate postgres commands to change data type from 'double precision' to 'real' (from 4 byte too 8 byte storage)
+
+```sql
+select B.parameter, table_schema, table_name,column_name,data_type
+
+,'alter table '|| table_name|| ' alter column value TYPE real ;'  as sql
+FROM information_schema.columns A left outer join seriescatalog B on B.tablename = A.TAble_name 
+where table_schema = 'hydromet'
+and column_name = 'value'
+and data_type = 'double precision'
+and B.parameter in ('batvolt','lenerr','power','msglen','timeerr','parity','battery')
+--and parameter is null
+--and table_name like '%anto_ch'
+-- parameter = 'hj'
+--and parameter = 'parity'
+
+```
+
+
