@@ -1,6 +1,7 @@
 The Pisces API is a .net core 2.0 application
 
-This page has configuration information.
+This page has configuration information, adapted from https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/linux-apache
+
 
 
 ### Configure Apache to send some requests to the web service (reverse proxy)
