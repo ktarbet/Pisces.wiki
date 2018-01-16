@@ -10,11 +10,12 @@ This page has configuration information.
 /etc/httpd/conf.d/hydromet.conf
 <VirtualHost *:80>
     ProxyPreserveHost On
-    ProxyPass / http://127.0.0.1:5000/
-    ProxyPassReverse / http://127.0.0.1:5000/
+    ProxyPass /pn-bin/api/ http://127.0.0.1:5000/
+    ProxyPassReverse /pn-bin/api/ http://127.0.0.1:5000/
     ErrorLog /var/log/httpd/hydromet-error.log
     CustomLog /var/log/httpd/hydromet-access.log common
 </VirtualHost>
+~
 
 
 
