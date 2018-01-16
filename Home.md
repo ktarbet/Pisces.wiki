@@ -42,6 +42,8 @@
 
 ## Web Services
 
+[Pisces API](pisces-api)
+
 [PHP webservice](https://github.com/usbr/water-webservice)
 
 [Self hosting webservice setup](https://github.com/usbr/Pisces/wiki/webservice-setup)
