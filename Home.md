@@ -20,6 +20,7 @@
 
 [Hydromet Server](https://github.com/usbr/Pisces/wiki/hydromet-server)
 
+[Pisces Profile Tool](https://github.com/usbr/Pisces/wiki/profile-tool)
 
 ## Alarm Phone and email/txt Notifications
 
