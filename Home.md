@@ -6,7 +6,7 @@
 
 [Copy Data From another Database](https://github.com/usbr/Pisces/wiki/copy-data)
 
-# [Analysis Tools](Analysis-Home)
+## [Analysis Tools](Analysis-Home)
 
 ## Time Series Calculations
 
@@ -20,6 +20,7 @@
 
 [Hydromet Server](https://github.com/usbr/Pisces/wiki/hydromet-server)
 
+[Pisces Profile Tool](https://github.com/usbr/Pisces/wiki/profile-animation-tool)
 
 ## Alarm Phone and email/txt Notifications
 
